@@ -10,7 +10,7 @@ import { TasksPage } from "./components/TasksPage"
 import { TaskDetails } from "./components/TaskDetails"
 import { Login } from "./components/Login"
 import { emptyCard } from "./ui"
-import { navigate, usePath, matchRoute } from "./router"
+import { navigate, redirect, usePath, matchRoute } from "./router"
 import { tasks as seed, load, save } from "./tasks"
 import type { Task, TaskDraft } from "./tasks"
 
@@ -26,15 +26,15 @@ function App_06() {
     useEffect(() => save(USER_KEY, user), [user])
 
     useEffect(() => {
-        if (!user && path !== "/login") navigate("/login")
-        if (user && path === "/login") navigate("/")
+        if (!user && path !== "/login") redirect("/login")
+        if (user && path === "/login") redirect("/")
     }, [user, path])
 
     const route = user ? matchRoute(path) : ({ name: "login" } as const)
     const activePath =
         route.name === "dashboard" ? "/" :
-        route.name === "add" ? "/tasks/new" :
-        route.name === "completed" ? "/completed" : "/tasks"
+            route.name === "add" ? "/tasks/new" :
+                route.name === "completed" ? "/completed" : "/tasks"
 
     const handleAdd = (draft: TaskDraft) => {
         const id = Math.max(0, ...tasks.map((t) => t.id)) + 1

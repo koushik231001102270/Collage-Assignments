@@ -18,6 +18,10 @@ export function navigate(path: string) {
     window.location.hash = path;
 }
 
+export function redirect(path: string) {
+    window.location.replace(`#${path}`);
+}
+
 export function usePath() {
     const [path, setPath] = useState(currentPath);
     useEffect(() => {
