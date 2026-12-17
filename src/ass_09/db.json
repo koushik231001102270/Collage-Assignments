@@ -1,0 +1,83 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "What I learned building seven React apps",
+      "author": "Koushik Chatterjee",
+      "content": "This semester I built seven small React apps for the frontend course, from a student directory to an expense tracker. The biggest lesson was that a tiny design system saves more time than any library. Once the colors, spacing and corner radii were fixed, every new page took hours instead of days.\n\nThe second lesson was to keep state in one place. Each app holds its data in the root component and passes it down through props, so bugs are easy to trace.\n\nNext I want to try a real backend, and a mock REST API is a good first step.",
+      "media": [
+        {
+          "kind": "image",
+          "url": "https://picsum.photos/id/0/1200/800"
+        }
+      ],
+      "createdAt": "2026-12-14T10:30:00.000Z",
+      "updatedAt": "2026-12-14T10:30:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "A weekend in Darjeeling on a student budget",
+      "author": "Ananya Sen",
+      "content": "We left Sealdah on the overnight train and reached New Jalpaiguri at dawn. A shared jeep up to Darjeeling cost far less than a private cab, and the views of the tea gardens were exactly the same.\n\nWe stayed in a hostel near the Mall Road, walked to Observatory Hill, and woke up at four for Tiger Hill. The sunrise over Kanchenjunga was worth every shiver.\n\nTotal spend for three days, including food and travel, came to about ₹6,500 each.",
+      "media": [
+        {
+          "kind": "image",
+          "url": "https://picsum.photos/id/1015/1200/800"
+        }
+      ],
+      "createdAt": "2026-12-08T08:15:00.000Z",
+      "updatedAt": "2026-12-08T08:15:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Why json-server is my favourite mock backend",
+      "author": "Rohan Das",
+      "content": "When the frontend is ready before the backend, json-server gives you a full REST API from a single JSON file. Every top-level array becomes a resource with GET, POST, PUT, PATCH and DELETE routes.\n\nChanges are written back to the file, so the data survives a restart. It is not meant for production, but for prototypes and college assignments it is perfect.",
+      "media": [],
+      "createdAt": "2026-12-02T14:00:00.000Z",
+      "updatedAt": "2026-12-05T09:20:00.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Notes on the HTML video element",
+      "author": "Priya Ghosh",
+      "content": "The video element needs only a source and the controls attribute to give readers a working player. Setting preload to metadata loads the length and the first frame without downloading the whole file.\n\nThe clip below is a short CC0 sample from MDN that I use for testing layouts.",
+      "media": [
+        {
+          "kind": "video",
+          "url": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+        }
+      ],
+      "createdAt": "2026-11-26T17:45:00.000Z",
+      "updatedAt": "2026-11-26T17:45:00.000Z"
+    },
+    {
+      "id": "5",
+      "title": "How I prepared for end-semester exams",
+      "author": "Sneha Roy",
+      "content": "Three weeks before the end-semester exams I made one rule: a single subject every morning and past papers every evening. Mornings were for reading and short notes. Evenings were for timed practice with old question papers.\n\nSleeping on time mattered more than any extra hour of study. On exam day I only revised my own notes and never opened a new topic.",
+      "media": [],
+      "createdAt": "2026-11-18T06:30:00.000Z",
+      "updatedAt": "2026-11-18T06:30:00.000Z"
+    },
+    {
+      "id": "6",
+      "title": "Five habits for cleaner TypeScript",
+      "author": "Arjun Mehta",
+      "content": "Turn on strict mode on day one, because it is much harder to switch on later. Prefer union types like \"asc\" | \"desc\" over enums. Use import type for anything that only exists at compile time.\n\nLet the compiler infer the return types of small functions, but write them out for exported ones. And when a value can be missing, say so in the type instead of hoping it is always there.",
+      "media": [],
+      "createdAt": "2026-11-10T12:00:00.000Z",
+      "updatedAt": "2026-11-10T12:00:00.000Z"
+    },
+    {
+      "title": "Atanu",
+      "author": "test",
+      "content": "demo",
+      "media": [],
+      "createdAt": "2026-12-16T18:09:18.760Z",
+      "updatedAt": "2026-12-16T18:09:18.760Z",
+      "id": "c6vFRhtNm9s"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
